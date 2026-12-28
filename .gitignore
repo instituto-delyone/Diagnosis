@@ -1,0 +1,22 @@
+# Keep server code and local configuration out of the static site.
+**/*_WORKER*.js
+**/*_worker*.js
+**/worker.js
+**/worker.ts
+**/wrangler.toml
+**/wrangler.json
+**/wrangler.jsonc
+**/.wrangler/
+**/.dev.vars
+**/.dev.vars.*
+**/.env
+**/.env.*
+!**/.env.example
+!**/.dev.vars.example
+*.js.map
+*.mjs.map
+*.ts.map
+*.css.map
+*.pem
+*.p12
+*.pfx
